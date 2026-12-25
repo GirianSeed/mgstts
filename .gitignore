@@ -25,7 +25,6 @@ cscope.po.out
 ### C/C++ ###
 # Prerequisites
 *.d
-
 # Object files
 *.o
 *.ko
@@ -33,28 +32,23 @@ cscope.po.out
 *.elf
 *.lo
 *.slo
-
 # Linker output
 *.ilk
 *.map
 *.exp
-
 # Precompiled Headers
 *.gch
 *.pch
-
 # Static libraries
 *.a
 *.lib
 *.la
 *.lai
-
 # Shared libraries
 *.so
 *.so.*
 *.dylib
 *.dll
-
 # Executables
 *.exe
 *.out
@@ -62,7 +56,6 @@ cscope.po.out
 *.i*86
 *.x86_64
 *.hex
-
 # Debug files
 *.dSYM/
 *.su
@@ -176,11 +169,14 @@ apploaderD.img
 *.dol
 *.rel
 
-### Custom exclusions ###
+### Customize for MGS:TTS ###
 
 *.bin
-*.gcx
-data.cnf
+*.ipk
+err.txt
+*_g.c
 
-### Custom exceptions ###
-!cdrom.img/
+## Game Command Language
+*.gcx
+*.gco
+*.cdo
